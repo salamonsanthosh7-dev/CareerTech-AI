@@ -1,6 +1,6 @@
 # CareerTech.AI
 
-AI-powered career intelligence SaaS starter built with React, Spring Boot, MySQL and Google Gemini.
+AI-powered career intelligence SaaS starter built with React, Spring Boot, MySQL and Groq AI LLM APIs.
 
 ## Requirements
 - Java 17+
@@ -16,9 +16,33 @@ CREATE DATABASE careertech_ai CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 
 ## 2. Configure backend
 Open `backend/src/main/resources/application.properties`.
-Set your MySQL username/password and optionally `GEMINI_API_KEY`.
+Set your MySQL username/password and optionally `Groq AI LLM APIs`.
 Get a key from https://aistudio.google.com/app/apikey.
-Never put the Gemini key in the React `.env` file.
+Never put the Groq AI LLM APIs
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+key in the React `.env` file.
 
 ## 3. Start backend (PowerShell)
 ```powershell
@@ -38,7 +62,7 @@ Open the URL Vite prints, normally http://localhost:5173.
 
 ## 5. Try it
 The app starts with sample career profile data. Set a target role, paste a job description, ask the assistant a question, or upload a PDF resume.
-Without a Gemini key, AI actions use clearly labelled demo responses. Job listings and news are loaded from public feeds where available and fall back to sample data if a feed is unavailable.
+Without a Groq AI LLM APIs key, AI actions use clearly labelled demo responses. Job listings and news are loaded from public feeds where available and fall back to sample data if a feed is unavailable.
 
 ## API endpoints
 - `GET /api/health`
